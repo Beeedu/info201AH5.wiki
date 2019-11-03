@@ -1,4 +1,4 @@
-Working Title  
+Climate Change Status by Nation
 Project: Emerald gate    
 Brandon Lynch  
 Jacqueline Jia  
@@ -24,24 +24,38 @@ We all live on this planet, and the changes in the Earth's climate has ramificat
 We will compare countries based on their change over time of the types of energy they are using and by their total emissions per capita. This will shed some light on whether certain countries have been improving or regressing over time with regard to their effect on climate change.
 
 **2.0 Research Questions**  
-What are the rankings of countries by the most decrease in emissions per capita (from 1980-2014)?  
-What are the rankings of countries by the total emissions per capita in 2014?
+ - What are the rankings of countries by the most decrease in emissions per capita (from 1980-2014)?  
+ - What are the rankings of countries by the total emissions per capita in 2014?
 
-**3.0 Possible data sets** 
-[CO2 emissions by nation](https://datahub.io/core/co2-fossil-by-nation#resource-co2-fossil-by-nation_zip). Includes data from 1751-2014 of a list of countries. Includes total fossil fuel emissions per year of each country and the makeup of those totals, ranging from as far as 1751-2014. 10 attributes, <n> observations.  
-[Earth surface temperature by country](https://www.kaggle.com/berkeleyearth/climate-change-earth-surface-temperature-data). Includes surface temperature of countries and cities from 1743-2013. 7 attributes, <n> observations.
+**3.0 Possible data sets**  
+ - [CO2 emissions by nation](https://datahub.io/core/co2-fossil-by-nation#resource-co2-fossil-by-nation_zip). Includes data from 1751-2014 of a list of countries. Includes total fossil fuel emissions per year of each country and the makeup of those totals, ranging from as far as 1751-2014. 10 attributes, 200+ observations.  
+ - [Earth surface temperature by country](https://www.kaggle.com/berkeleyearth/climate-change-earth-surface-temperature-data). Includes surface temperature of countries and cities from 1743-2013. 7 attributes, 200+ observations.
 
 **4.0 Information visualizations**  
+![](https://ourworldindata.org/exports/gdp-per-capita-in-us-dollar-world-bank_v3_850x600.svg)  
+*Figure 1.* This graphic shows the GDP per capita of countries around the world. Our graphic would look similar, except it would compare CO2 emissions per capita by country, for example. (*Source*: https://ourworldindata.org) [1]  
+
+![](https://assets.weforum.org/editor/nKlAU07_vOLeEXIcrlOcFHeTrkDkKxqBTm4fcd3J-nY.PNG)  
+*Figure 2.* This graphic shows the share of CO2 emissions of a selection of countries over time. Our graphic would look similar, comparing change in CO2 emissions of different countries over time, for example. The user could select which countries to compare. (*Source*: https://europeansting.com) [2]  
 
 **5.0 Team work commitments**  
 Thursdays, 2:30-4:30 PM
 Communicate with emails.
-At weekly meetings, if people have feedback, we will bring it up and address it as a group.
+At weekly meetings, if people have feedback, we will bring it up and address it as a group.  
+
 Goals:
-- Brandon: Coding/writing
+- Brandon: Learn about using skills in R and data analysis in a team setting.
 - Natt: 
+- Jacqueline: 
+- Jason: 
+  
+Roles:
+- Brandon: Coding/writing
+- Natt: Coding/writing
 - Jacqueline: Writing/brainstorming
 - Jason: Coding
 
 **6.0 References**  
+[1] Roser, Max. “Economic Growth.” Our World in Data, 24 Nov. 2013, https://ourworldindata.org/economic-growth.  
 
+[2] October 31, 2019, et al. “How Each Country's Share of Global CO2 Emissions Changes over Time.” The European Sting - Critical News & Insights on European Politics, Economy, Foreign Affairs, Business & Technology - Europeansting.com, 14 Jan. 2019, https://europeansting.com/2019/01/14/how-each-countrys-share-of-global-co2-emissions-changes-over-time/.
