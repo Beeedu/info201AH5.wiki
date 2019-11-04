@@ -46,7 +46,7 @@ At weekly meetings, if people have feedback, we will bring it up and address it 
 Goals:
 - Brandon: Learn about using skills in R and data analysis in a team setting.
 - Natt: 
-- Jacqueline: 
+- Jacqueline: To put a lot of effort into the group project and finish it as perfectly as possible. The coding part is my weakness, so by completing the project, I would like to learn things from my groupmates and challenge myself from different sides. 
 - Jason: 
   
 Roles:
