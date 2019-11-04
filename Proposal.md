@@ -47,7 +47,7 @@ Goals:
 - Brandon: Learn about using skills in R and data analysis in a team setting.
 - Natt: 
 - Jacqueline: To put a lot of effort into the group project and finish it as perfectly as possible. The coding part is my weakness, so by completing the project, I would like to learn things from my groupmates and challenge myself from different sides. 
-- Jason: 
+- Jason: Help the team anything needed. Will put most of the effort on coding and maybe a little on writing.
   
 Roles:
 - Brandon: Coding/writing
