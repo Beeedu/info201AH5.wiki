@@ -1,4 +1,4 @@
-Climate Change Status by Nation
+Climate Change Status by Nation  
 Project: Emerald gate    
 Brandon Lynch  
 Jacqueline Jia  
