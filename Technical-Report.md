@@ -10,26 +10,26 @@ The Information School
 University of Washington  
 Autumn 2019  
 
-*1.0 Introduction*  
+**1.0 Introduction**  
 
-*2.0 Research questions*  
+**2.0 Research questions**  
  - Question 1?
  - Question 2?
 
-*3.0 The data set*  
+**3.0 The data set**  
 
-*4.0 Information visualizations*  
+**4.0 Information visualizations**  
 
-*5.0 Technical description of Shiny application*  
+**5.0 Technical description of Shiny application**  
 
-*6.0 Conclusion*  
+**6.0 Conclusion**  
 
-*Acknowledgements*  
+**Acknowledgements**  
 
-*References*  
+**References**  
 
-*Appendix 1: Data Dictionary*  
+**Appendix 1: Data Dictionary**  
 
-*Appendix 2: Reflections*  
+**Appendix 2: Reflections**  
 
-*Appendix 3: Use of Envisioning Cards*  
+**Appendix 3: Use of Envisioning Cards**  
