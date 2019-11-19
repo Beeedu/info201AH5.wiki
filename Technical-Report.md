@@ -11,38 +11,74 @@ University of Washington
 Autumn 2019  
 
 **1.0 Introduction**  
-- Problem Situation: Our group is focusing on a global environmental issue, and it involves with physical, social, and cultural sites. 
+- Problem Situation: Our group is focusing on a global environmental issue, and it involves physical, social, and cultural sites. Some countries might not have the stability or the resources to commit to cleaner forms of energy, and comparing countries based solely off of energy would be blind to these other factors, and thus a potentially unfair representation of those countries. People viewing this data could lead to the formation of opinions of countries based on their energy data and could affect the lives of people in those countries by having their reputation changed. Under our problem situation, there could be many direct and indirect stakeholders. For example, the policy-makers of countries could be the direct stakeholder and citizens are the indirect stakeholders. Our team wants to create a new website to present direct visualization-based data to the audience and evoke the action of environmental protection. 
 
+ - What is the problem: Climate change has been an increasingly imminent issue over time. All over the world, ice caps are melting, sea levels are rising, the weather is becoming more extreme, floods and droughts are more common, and more. All of these changes are a consequence of the Earth's global average temperature increasing, which is due to our rapidly changing atmosphere. In order to reverse this change in the atmosphere, drastic changes in nations' carbon emissions must take place.
 
-Describe the general problem situation, by answering these and similar questions:
-What is the setting of the problem? Who are the direct and indirect stakeholders
-(see the Envisioning Cards). What values and tensions are in play for societies and
-individual people? What are the general issues at stake? What policy and ethical
-elements bear on the problem? What other work has been done in this area? How
-are building on this work? Why do you care about this problem and what motivates
-you to work on it?
-You employ the Envisioning Cards to address these and similar questions about the
-social implications and the ethical considerations of your work. 
+ - Why does it matter: We all live on this planet, and the changes in the Earth's climate has ramifications on the world as a whole. Rising sea levels endanger countries' coastlines, increased carbon levels in the atmosphere also affects marine life and food availability, and with how connected the world is, a crisis in one country will have ramifications on many locations.
 
+ - How will it be addressed: We will compare countries based on their change over time of the types of energy they are using and by their total emissions per capita. This will shed some light on whether certain countries have been improving or regressing over time with regard to their effect on climate change.
 
 **2.0 Research questions**  
- - Question 1?
- - Question 2?
+ - Question 1: What are the rankings of countries by the most decrease in emissions per capita (from 1980-2014)?
+ - Question 2: What are the rankings of countries by the total emissions per capita in 2014?
 
 **3.0 The data set**  
+ - [CO2 emissions by nation](https://datahub.io/core/co2-fossil-by-nation#resource-co2-fossil-by-nation_zip) Includes data from 1751-2014 of a list of countries. Includes total fossil fuel emissions per year of each country and the makeup of those totals, ranging from as far as 1751-2014. 10 attributes, 200+ observations. Each observation represents the fossil fuel CO2 emissions of a country in each year from 1751 to 2014. 
+ - [Earth surface temperature data](https://www.kaggle.com/berkeleyearth/climate-change-earth-surface-temperature-data) Includes surface temperature of countries and cities from 1743-2013. 7 attributes, 200+ observations. Observations represent the average temperature of a city in a country in a specific year. 
+
+
+(You describe the original data set, answering such questions as: (1) Who created it?
+(2) Why was it created? (3) Where did you access it? (4) What represents an
+“observation”? (5) What “variables” does each observation have? (6) How big is the
+data set? If it is a sub-set of a larger data set, how was the sub-set created? (7) If the
+data set represents people, who has been included and who has been excluded?
+You employ the envisioning cards to clarify the strengths and weaknesses of the
+data set(s).)
 
 **4.0 Information visualizations**  
+(You describe the strengths and the weaknesses of the data set.
+Data wrangling. You discuss how you organized and cleaned your data. How did
+you reshape your data? How are missing values handled?
+You refer to the appendix: Data Dictionary.
+
+You describe your approach for visualizing the data sets. This section should be
+quite closely linked to your research questions. You describe the specific choices
+you’ve made for visualizing the data)
 
 **5.0 Technical description of Shiny application**  
+(You describe how your Shiny application is built. You describe its major
+components and how they work. Key questions to answer: (1) How did you load
+your data (e.g., .csv file, API, etc.)? (2) What major libraries did you use? (3) How
+did you organize your code (directories and code files)? (4) What questions, if any,
+will you be answering with statistical analysis/machine learning?)
 
 **6.0 Conclusion**  
+(You should summarize: (1) The strengths and weaknesses of the project; (2) The
+main lessons that you learned; and (3) The future work that you or someone else
+might pursue. )
 
 **Acknowledgements**  
+(Use this optional element to acknowledge anyone who substantially helped you
+with your project. )
 
 **References**  
 
 **Appendix 1: Data Dictionary**  
+(In this appendix you should describe the variables that make up your data set,
+including: The name of the variable, a description of its meaning, the data type, and
+the measurement type. A suggestion format is a table such as this: )
+
+[1] Roser, Max. “Economic Growth.” Our World in Data, 24 Nov. 2013, https://ourworldindata.org/economic-growth.
+
+[2] October 31, 2019, et al. “How Each Country's Share of Global CO2 Emissions Changes over Time.” The European Sting - Critical News & Insights on European Politics, Economy, Foreign Affairs, Business & Technology - Europeansting.com, 14 Jan. 2019, https://europeansting.com/2019/01/14/how-each-countrys-share-of-global-co2-emissions-changes-over-time/.
 
 **Appendix 2: Reflections**  
+(In this appendix each team member should write a personal reflection on the project
+[> 150 words]. Topics might include: What you learned, what you found
+satisfying/frustrating, what you would do differently in the future, how the project
+positioned you to develop your identity for coder, thinker, and innovator, and so
+forth.)
 
 **Appendix 3: Use of Envisioning Cards**  
+(In this appendix include a brief discussion of how you used the envisioning cards. )
