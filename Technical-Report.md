@@ -64,6 +64,8 @@ with your project. )
 
 **References**  
 
+https://www.sharpsightlabs.com/blog/map-talent-competitiveness/
+
 **Appendix 1: Data Dictionary**  
 (In this appendix you should describe the variables that make up your data set,
 including: The name of the variable, a description of its meaning, the data type, and
