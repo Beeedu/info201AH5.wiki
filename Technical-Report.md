@@ -53,6 +53,8 @@ your data (e.g., .csv file, API, etc.)? (2) What major libraries did you use? (3
 did you organize your code (directories and code files)? (4) What questions, if any,
 will you be answering with statistical analysis/machine learning?)
 
+Our data is from a .csv file, and we used a variety of libraries, primarily dplyr, ggplot, and leaflet. We had an analysis.R file to reshape data, a my_ui.R file for the Shiny app ui, a my_server.R file for the server commands, and an app.R file that uses the ui and server files to run a Shiny app. The analysis shown through the app will answer questions regarding the relationship of the carbon emissions of various nations with each other, with time, and with geographical location.
+
 **6.0 Conclusion**  
 (You should summarize: (1) The strengths and weaknesses of the project; (2) The
 main lessons that you learned; and (3) The future work that you or someone else
@@ -75,7 +77,7 @@ https://www.sharpsightlabs.com/blog/map-talent-competitiveness/
 including The name of the variable, a description of its meaning, the data type, and
 the measurement type. A suggestion format is a table such as this: )
 
-Nation(nomial=categorical, CO2 emissions per capita(ratio=continuous, Year(interval=continuous
+Nation(nominal=categorical), CO2 emissions per capita(ratio=continuous), Year(interval=continuous)
 
 **Appendix 2: Reflections**  
 (In this appendix each team member should write a personal reflection on the project
@@ -83,6 +85,8 @@ Nation(nomial=categorical, CO2 emissions per capita(ratio=continuous, Year(inter
 satisfying/frustrating, what you would do differently in the future, how the project
 positioned you to develop your identity for coder, thinker, and innovator, and so
 forth.)
+
+ - Brandon: I learned that a lot of the work in analyzing data comes from the cleaning and reshaping of the data set, and the sometimes surprisingly tricky choices required when cleaning it. For example, while creating the map visualization, I inspected our data and found that while the map has modern borders, our data includes observations as far back as 1751, so some of the observations are for countries whose borders do not exist today. Specifically, there is data for the USSR, but also the Russian Federation, Ukraine, and other currently sovereign nations that used to make up the USSR. While ignoring data felt like a bad choice for the continuity of data over time, including data for the USSR and keeping it accurate and representative would mean a very complicated solution and possibly having multiple sets of nation borders ready to use. Given the scope of this project, omitting data from powers that no longer exist was the best option. In cases like this especially, wrangling data required me to work as a thinker and innovator in addition to just a coder.
 
 **Appendix 3: Use of Envisioning Cards**  
 (In this appendix include a brief discussion of how you used the envisioning cards. )
