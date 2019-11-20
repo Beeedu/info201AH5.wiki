@@ -71,9 +71,6 @@ https://www.sharpsightlabs.com/blog/map-talent-competitiveness/
 [2] October 31, 2019, et al. “How Each Country's Share of Global CO2 Emissions Changes over Time.” The European Sting - Critical News & Insights on European Politics, Economy, Foreign Affairs, Business & Technology - Europeansting.com, 14 Jan. 2019, https://europeansting.com/2019/01/14/how-each-countrys-share-of-global-co2-emissions-changes-over-time/.
 
 **Appendix 1: Data Dictionary**  
-(In this appendix you should describe the variables that make up your data set,
-including The name of the variable, a description of its meaning, the data type, and
-the measurement type. A suggestion format is a table such as this: )
 
 | Variable Name | Description | Data Type |
 | :----------- | :-----------: | :----------- |
@@ -81,8 +78,6 @@ the measurement type. A suggestion format is a table such as this: )
 | CO2 emissions per capita | Carbon dioxide gas emissions per people in each country | Ratio(Continuous) |
 | Year | The number of each year from 1751 to 2014 | Interval(Continuous) |
 
-
-Nation(nominal=categorical), CO2 emissions per capita(ratio=continuous), Year(interval=continuous)
 
 **Appendix 2: Reflections**  
 (In this appendix each team member should write a personal reflection on the project
@@ -92,6 +87,8 @@ positioned you to develop your identity for coder, thinker, and innovator, and s
 forth.)
 
  - Brandon: I learned that a lot of the work in analyzing data comes from the cleaning and reshaping of the data set, and the sometimes surprisingly tricky choices required when cleaning it. For example, while creating the map visualization, I inspected our data and found that while the map has modern borders, our data includes observations as far back as 1751, so some of the observations are for countries whose borders do not exist today. Specifically, there is data for the USSR, but also the Russian Federation, Ukraine, and other currently sovereign nations that used to make up the USSR. While ignoring data felt like a bad choice for the continuity of data over time, including data for the USSR and keeping it accurate and representative would mean a very complicated solution and possibly having multiple sets of nation borders ready to use. Given the scope of this project, omitting data from powers that no longer exist was the best option. In cases like this especially, wrangling data required me to work as a thinker and innovator in addition to just a coder.
+
+ - Jacqueline: I learned a lot from this project. Due to in charging of the major part of writing, I have a better understanding of how to develop a meaningful research question and how to find relevant data set to develop the research question. Our project is focusing on globally CO2 emissions each year and we want to figure out which country did a good job of cutting CO2 emissions. It takes a while for us to find a correlated and useful dataset to develop this project because the data does not contain everything that we want, such as, years, nations, and CO2 emissions per capita. It is also an obstacle to clean and sort the data and create a shiny application. I learned to create a table in r markdown format by searching sources online, and I feel fun to learn new things, even it is a really easy task. Also, by looking over the envisioning cards, I gain a deeper thought of the connection between people and technology. It is always better to think more and deep before you publish the work. 
 
 **Appendix 3: Use of Envisioning Cards**  
 (In this appendix include a brief discussion of how you used the envisioning cards. )
