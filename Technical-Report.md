@@ -76,7 +76,7 @@ including The name of the variable, a description of its meaning, the data type,
 the measurement type. A suggestion format is a table such as this: )
 
 | Variable Name | Description | Data Type |
-| ----------- | ----------- || ----------- |
+| ----------- | ----------- | ----------- |
 | Nation | Title | Nominal(Categorical) |
 | CO2 emissions per capita | Ratio(Continuous)| Ratio(Continuous) |
 | Year |ddd| Interval(Continuous) |
