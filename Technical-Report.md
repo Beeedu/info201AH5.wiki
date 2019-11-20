@@ -65,6 +65,7 @@ with your project. )
 **References**  
 
 https://www.sharpsightlabs.com/blog/map-talent-competitiveness/
+
 [1] Roser, Max. “Economic Growth.” Our World in Data, 24 Nov. 2013, https://ourworldindata.org/economic-growth.
 
 [2] October 31, 2019, et al. “How Each Country's Share of Global CO2 Emissions Changes over Time.” The European Sting - Critical News & Insights on European Politics, Economy, Foreign Affairs, Business & Technology - Europeansting.com, 14 Jan. 2019, https://europeansting.com/2019/01/14/how-each-countrys-share-of-global-co2-emissions-changes-over-time/.
