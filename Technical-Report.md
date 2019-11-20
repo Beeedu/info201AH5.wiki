@@ -75,6 +75,13 @@ https://www.sharpsightlabs.com/blog/map-talent-competitiveness/
 including The name of the variable, a description of its meaning, the data type, and
 the measurement type. A suggestion format is a table such as this: )
 
+| Variable Name | Description | Data Type |
+| ----------- | ----------- || ----------- |
+| Nation | Title | Nominal(Categorical) |
+| CO2 emissions per capita | Ratio(Continuous)| Ratio(Continuous) |
+| Year |ddd| Interval(Continuous) |
+
+
 Nation(nominal=categorical), CO2 emissions per capita(ratio=continuous), Year(interval=continuous)
 
 **Appendix 2: Reflections**  
