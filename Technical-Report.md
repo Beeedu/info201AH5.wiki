@@ -12,7 +12,7 @@ Autumn 2019
 **1.0 Introduction**  
 - Problem Situation: Our group is focusing on a global environmental issue, and it involves physical, social, and cultural sites. Some countries might not have the stability or the resources to commit to cleaner forms of energy, and comparing countries based solely off of energy would be blind to these other factors, and thus a potentially unfair representation of those countries. People viewing this data could lead to the formation of opinions of countries based on their energy data and could affect the lives of people in those countries by having their reputation changed. Under our problem situation, there could be many direct and indirect stakeholders. For example, the policy-makers of countries could be the direct stakeholder and citizens are the indirect stakeholders. Our team wants to create a new website to present direct visualization-based data to the audience and evoke the action of environmental protection. 
 
- - What is the problem: Climate change has been an increasingly imminent issue over time. All over the world, ice caps are melting, sea levels are rising, the weather is becoming more extreme, floods and droughts are more common, and more. All of these changes are a consequence of the Earth's global average temperature increasing, which is due to our rapidly changing atmosphere. In order to reverse this change in the atmosphere, drastic changes in nations' carbon emissions must take place.
+ - What is the problem: Climate change has been an increasingly imminent issue over time. All over the world, ice caps are melting, sea levels are rising, the weather is becoming more extreme, floods and droughts are more common, and more. All of these changes are a consequence of the Earth's global average temperature increasing, which is due to our rapidly changing atmosphere. To reverse this change in the atmosphere, drastic changes in nations' carbon emissions must take place.
 
  - Why does it matter: We all live on this planet, and the changes in the Earth's climate has ramifications on the world as a whole. Rising sea levels endanger countries' coastlines, increased carbon levels in the atmosphere also affects marine life and food availability, and with how connected the world is, a crisis in one country will have ramifications on many locations.
 
@@ -26,11 +26,11 @@ Autumn 2019
 [CO2 emissions by nation](https://datahub.io/core/co2-fossil-by-nation#resource-co2-fossil-by-nation_zip) Includes data from 1751-2014 of a list of countries. Includes total fossil fuel emissions per year of each country and the makeup of those totals, ranging from as far as 1751-2014. 10 attributes, 200+ observations. Each observation represents the fossil fuel CO2 emissions of a country in a certain year from 1751 to 2014. 
 
 
-(You describe the original data set, answering such questions as: (1) Who created it?
+(You describe the original data set, answering such questions as (1) Who created it?
 (2) Why was it created? (3) Where did you access it? (4) What represents an
 “observation”? (5) What “variables” does each observation have? (6) How big is the
 data set? If it is a sub-set of a larger data set, how was the sub-set created? (7) If the
-data set represents people, who has been included and who has been excluded?
+data set represents people, who have been included and who has been excluded?
 You employ the envisioning cards to clarify the strengths and weaknesses of the
 data set(s).)
 
@@ -51,7 +51,7 @@ your data (e.g., .csv file, API, etc.)? (2) What major libraries did you use? (3
 did you organize your code (directories and code files)? (4) What questions, if any,
 will you be answering with statistical analysis/machine learning?)
 
-Our data is from a .csv file, and we used a variety of libraries, primarily dplyr, ggplot, and leaflet. We had an analysis.R file to reshape data, a my_ui.R file for the Shiny app ui, a my_server.R file for the server commands, and an app.R file that uses the ui and server files to run a Shiny app. The analysis shown through the app will answer questions regarding the relationship of the carbon emissions of various nations with each other, with time, and with geographical location.
+Our data is from a .csv file, and we used a variety of libraries, primarily dplyr, ggplot, and leaflet. We had an analysis.R file to reshape data, a my_ui.R file for the Shiny app UI, a my_server.R file for the server commands, and an app.R file that uses the UI and server files to run a Shiny app. The analysis shown through the app will answer questions regarding the relationship of the carbon emissions of various nations with each other, with time, and with geographical location.
 
 **6.0 Conclusion**  
 (You should summarize: (1) The strengths and weaknesses of the project; (2) The
@@ -76,10 +76,10 @@ including The name of the variable, a description of its meaning, the data type,
 the measurement type. A suggestion format is a table such as this: )
 
 | Variable Name | Description | Data Type |
-| ----------- | ----------- | ----------- |
-| Nation | Title | Nominal(Categorical) |
-| CO2 emissions per capita | Ratio(Continuous)| Ratio(Continuous) |
-| Year |ddd| Interval(Continuous) |
+| :----------- | :-----------: | :----------- |
+| Nation | The name of each country | Nominal(Categorical) |
+| CO2 emissions per capita | Carbon dioxide gas emissions per people in each country | Ratio(Continuous) |
+| Year | The number of each year from 1751 to 2014 | Interval(Continuous) |
 
 
 Nation(nominal=categorical), CO2 emissions per capita(ratio=continuous), Year(interval=continuous)
