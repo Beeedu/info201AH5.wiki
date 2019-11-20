@@ -23,8 +23,7 @@ Autumn 2019
  - Question 2: What are the rankings of countries by the total emissions per capita in 2014?
 
 **3.0 The data set**  
- - [CO2 emissions by nation](https://datahub.io/core/co2-fossil-by-nation#resource-co2-fossil-by-nation_zip) Includes data from 1751-2014 of a list of countries. Includes total fossil fuel emissions per year of each country and the makeup of those totals, ranging from as far as 1751-2014. 10 attributes, 200+ observations. Each observation represents the fossil fuel CO2 emissions of a country in each year from 1751 to 2014. 
- - [Earth surface temperature data](https://www.kaggle.com/berkeleyearth/climate-change-earth-surface-temperature-data) Includes surface temperature of countries and cities from 1743-2013. 7 attributes, 200+ observations. Observations represent the average temperature of a city in a country in a specific year. 
+[CO2 emissions by nation](https://datahub.io/core/co2-fossil-by-nation#resource-co2-fossil-by-nation_zip) Includes data from 1751-2014 of a list of countries. Includes total fossil fuel emissions per year of each country and the makeup of those totals, ranging from as far as 1751-2014. 10 attributes, 200+ observations. Each observation represents the fossil fuel CO2 emissions of a country in a certain year from 1751 to 2014. 
 
 
 (You describe the original data set, answering such questions as: (1) Who created it?
