@@ -72,8 +72,10 @@ https://www.sharpsightlabs.com/blog/map-talent-competitiveness/
 
 **Appendix 1: Data Dictionary**  
 (In this appendix you should describe the variables that make up your data set,
-including: The name of the variable, a description of its meaning, the data type, and
+including The name of the variable, a description of its meaning, the data type, and
 the measurement type. A suggestion format is a table such as this: )
+
+Nation(nomial=categorical, CO2 emissions per capita(ratio=continuous, Year(interval=continuous
 
 **Appendix 2: Reflections**  
 (In this appendix each team member should write a personal reflection on the project
