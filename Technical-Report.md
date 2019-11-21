@@ -33,7 +33,7 @@ The data set is fortunately already well organized for our purposes (columns for
 
 **5.0 Technical description of Shiny application**  
 
-Our data is from a .csv file, and we used a variety of libraries, primarily dplyr, ggplot, and leaflet. We had an analysis.R file to reshape data, a my_ui.R file for the Shiny app UI, a my_server.R file for the server commands, and an app.R file that uses the UI and server files to run a Shiny app. The analysis shown through the app will answer questions regarding the relationship of the carbon emissions of various nations with each other, with time, and with geographical location.
+Our data is from a .csv file, and we used a variety of libraries, primarily dplyr, ggplot, and leaflet, in order to shape and visualize our data. We had an analysis.R file to reshape data, a my_ui.R file for the Shiny app UI, a my_server.R file for the server commands and plotting, and an app.R file that uses the UI and server files to run a Shiny app. Information for the text on the shiny app is included by markdown files. The analysis shown through the app will answer questions regarding the relationship of the carbon emissions of various nations with each other, with time, and with geographical location. For the line plot, the user is able to choose a range of years to look at and choose which countries to view. For the world map, the user is able to select the year from which the map's data will show.
 
 **6.0 Conclusion**  
 
