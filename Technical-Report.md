@@ -36,11 +36,6 @@ quite closely linked to your research questions. You describe the specific choic
 you’ve made for visualizing the data)
 
 **5.0 Technical description of Shiny application**  
-(You describe how your Shiny application is built. You describe its major
-components and how they work. Key questions to answer: (1) How did you load
-your data (e.g., .csv file, API, etc.)? (2) What major libraries did you use? (3) How
-did you organize your code (directories and code files)? (4) What questions, if any,
-will you be answering with statistical analysis/machine learning?)
 
 Our data is from a .csv file, and we used a variety of libraries, primarily dplyr, ggplot, and leaflet. We had an analysis.R file to reshape data, a my_ui.R file for the Shiny app UI, a my_server.R file for the server commands, and an app.R file that uses the UI and server files to run a Shiny app. The analysis shown through the app will answer questions regarding the relationship of the carbon emissions of various nations with each other, with time, and with geographical location.
 
@@ -71,17 +66,12 @@ https://www.sharpsightlabs.com/blog/map-talent-competitiveness/
 
 
 **Appendix 2: Reflections**  
-(In this appendix each team member should write a personal reflection on the project
-[> 150 words]. Topics might include: What you learned, what you found
-satisfying/frustrating, what you would do differently in the future, how the project
-positioned you to develop your identity for coder, thinker, and innovator, and so
-forth.)
 
  - Brandon: I learned that a lot of the work in analyzing data comes from the cleaning and reshaping of the data set, and the sometimes surprisingly tricky choices required when cleaning it. For example, while creating the map visualization, I inspected our data and found that while the map has modern borders, our data includes observations as far back as 1751, so some of the observations are for countries whose borders do not exist today. Specifically, there is data for the USSR, but also the Russian Federation, Ukraine, and other currently sovereign nations that used to make up the USSR. While ignoring data felt like a bad choice for the continuity of data over time, including data for the USSR and keeping it accurate and representative would mean a very complicated solution and possibly having multiple sets of nation borders ready to use. Given the scope of this project, omitting data from powers that no longer exist was the best option. In cases like this especially, wrangling data required me to work as a thinker and innovator in addition to just a coder.
 
  - Jacqueline: I learned a lot from this project. Due to in charging of the major part of writing, I have a better understanding of how to develop a meaningful research question and how to find relevant data set to develop the research question. Our project is focusing on globally CO2 emissions each year and we want to figure out which country did a good job of cutting CO2 emissions. It takes a while for us to find a correlated and useful dataset to develop this project because the data does not contain everything that we want, such as, years, nations, and CO2 emissions per capita. It is also an obstacle to clean and sort the data and create a shiny application. I learned to create a table in r markdown format by searching sources online, and I feel fun to learn new things, even it is a really easy task. Also, by looking over the envisioning cards, I gain a deeper thought of the connection between people and technology. It is always better to think more and deep before you publish the work. 
 
- - Jason: In this project, I learned how to make tables, maps, graphs, etc as virtualization to present our data with R. Also on how to use these virtualization with shiny. I found frustrating with shiny which is something that I still need to learn and work on more. Others like confusion on some coding errors that I don’t know what is wrong with the code and I can’t solve it. These just make me frustrated with I am solving code. In the future, I would like to master all the skills before working on the project. This way I don’t have to always look up online and in book when I am writing code which this will disrupt my thinking and thoughts on the code. This project helps me become a better coder and thinker on how to solve the code and make the code prettier for people to read and understand.
+ - Jason: In this project, I learned how to make tables, maps, graphs, etc as virtualization to present our data with R, also on how to use these virtualizations with shiny. I found frustrating with shiny which is something that I still need to learn and work on more. Others like confusion on some coding errors that I don’t know what is wrong with the code and I can’t solve it. These just make me frustrated with what I am solving code. In the future, I would like to master all the skills before working on the project. This way I don’t have to always look up online and in the book when I am writing code which will disrupt my thinking and thoughts on the code. This project helps me become a better coder and thinker on how to solve the code and make the code prettier for people to read and understand.
 
 **Appendix 3: Use of Envisioning Cards**  
 By reading the definition and introduction of direct and indirect stakeholders envisioning cards, we have a better understanding of the meaning of direct and indirect stakeholders, and it leads to deeper thinking of our users. By reading the political realities card, we went back and reconsider our dataset. The dataset we used includes the nation's data from a long time ago, but some of the countries separated and form new countries, and it is difficult for us to sort them, so it could be counted as the weakness of our data.  
