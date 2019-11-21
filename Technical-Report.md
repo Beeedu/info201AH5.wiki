@@ -23,16 +23,7 @@ Autumn 2019
  - Question 2: What are the rankings of countries by the total emissions per capita in 2014?
 
 **3.0 The data set**  
-[CO2 emissions by nation](https://datahub.io/core/co2-fossil-by-nation#resource-co2-fossil-by-nation_zip) Includes data from 1751-2014 of a list of countries. Includes total fossil fuel emissions per year of each country and the makeup of those totals, ranging from as far as 1751-2014. 10 attributes, 200+ observations. Each observation represents the fossil fuel CO2 emissions of a country in a certain year from 1751 to 2014. 
-
-
-(You describe the original data set, answering such questions as (1) Who created it?
-(2) Why was it created? (3) Where did you access it? (4) What represents an
-“observation”? (5) What “variables” does each observation have? (6) How big is the
-data set? If it is a sub-set of a larger data set, how was the sub-set created? (7) If the
-data set represents people, who have been included and who has been excluded?
-You employ the envisioning cards to clarify the strengths and weaknesses of the
-data set(s).)
+[CO2 emissions by nation](https://datahub.io/core/co2-fossil-by-nation#resource-co2-fossil-by-nation_zip) Includes data from 1751-2014 of a list of countries. Includes total fossil fuel emissions per year of each country and the makeup of those totals, ranging from as far as 1751-2014. 10 attributes, 200+ observations. Each observation represents the fossil fuel CO2 emissions of a country in a certain year from 1751 to 2014. Data comes from the Carbon Dioxide Information Analysis Center (CDIAC). original csv: http://cdiac.ornl.gov/ftp/ndp030/CSV-FILES/nation.1751_2014.csv The data was prepared by the datahub.io project.
 
 **4.0 Information visualizations**  
 (You describe the strengths and the weaknesses of the data set.
