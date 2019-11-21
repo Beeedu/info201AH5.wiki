@@ -10,6 +10,7 @@ University of Washington
 Autumn 2019  
 
 **1.0 Introduction**  
+
 - Problem Situation: Our group is focusing on a global environmental issue, and it involves physical, social, and cultural sites. Some countries might not have the stability or the resources to commit to cleaner forms of energy, and comparing countries based solely off of energy would be blind to these other factors, and thus a potentially unfair representation of those countries. People viewing this data could lead to the formation of opinions of countries based on their energy data and could affect the lives of people in those countries by having their reputation changed. Under our problem situation, there could be many direct and indirect stakeholders. For example, the policy-makers of countries could be the direct stakeholder and citizens are the indirect stakeholders. Our team wants to create a new website to present direct visualization-based data to the audience and evoke the action of environmental protection. 
 
  - What is the problem: Climate change has been an increasingly imminent issue over time. All over the world, ice caps are melting, sea levels are rising, the weather is becoming more extreme, floods and droughts are more common, and more. All of these changes are a consequence of the Earth's global average temperature increasing, which is due to our rapidly changing atmosphere. To reverse this change in the atmosphere, drastic changes in nations' carbon emissions must take place.
@@ -23,6 +24,7 @@ Autumn 2019
  - Question 2: What are the rankings of countries by the total emissions per capita in 2014?
 
 **3.0 The data set**  
+
 [CO2 emissions by nation](https://datahub.io/core/co2-fossil-by-nation#resource-co2-fossil-by-nation_zip) Includes data from 1751-2014 of a list of countries. Includes total fossil fuel emissions per year of each country and the makeup of those totals, ranging from as far as 1751-2014. 10 attributes, 200+ observations. Each observation represents the fossil fuel CO2 emissions of a country in a certain year from 1751 to 2014. Data comes from the Carbon Dioxide Information Analysis Center (CDIAC). original csv: http://cdiac.ornl.gov/ftp/ndp030/CSV-FILES/nation.1751_2014.csv The data was prepared by the datahub.io project.
 
 **4.0 Information visualizations**  
@@ -40,13 +42,8 @@ you’ve made for visualizing the data)
 Our data is from a .csv file, and we used a variety of libraries, primarily dplyr, ggplot, and leaflet. We had an analysis.R file to reshape data, a my_ui.R file for the Shiny app UI, a my_server.R file for the server commands, and an app.R file that uses the UI and server files to run a Shiny app. The analysis shown through the app will answer questions regarding the relationship of the carbon emissions of various nations with each other, with time, and with geographical location.
 
 **6.0 Conclusion**  
-(You should summarize: (1) The strengths and weaknesses of the project; (2) The
-main lessons that you learned; and (3) The future work that you or someone else
-might pursue. )
 
-**Acknowledgements**  
-(Use this optional element to acknowledge anyone who substantially helped you
-with your project. )
+Our project fully represents the CO2 emissions among various countries from 1751 to 2014 and displays interaction visualizations to our audience to demonstrate the emission trend of different countries. The strength we have is that we combine the CO2 emissions per capita, year, and nation to show the detail of emission per person per year instead of showing the whole country emission. The data would be fairer for the countries that have a larger population. By going through the dataset we have, the unity of nations may be one of the possible weaknesses. The time range of the data is pretty long, and during this period, some of the countries split apart and form to new countries, and changing national borders also brings uncertain to our project, so it is hard for the data to be consistency and unity. All of our group members learn many things by doing this project, and to sum up, the main lesson that we learned is the complete flow path of creating a project. Beginning with brainstorming ideas, finding relevant databases, cleaning and wrangling them, coding and then, presenting data in an interacting way to the audience. We might keep working on our project and revise a new version in the future if we have time. 
 
 **References**  
 
@@ -74,4 +71,5 @@ https://www.sharpsightlabs.com/blog/map-talent-competitiveness/
  - Jason: In this project, I learned how to make tables, maps, graphs, etc as virtualization to present our data with R, also on how to use these virtualizations with shiny. I found frustrating with shiny which is something that I still need to learn and work on more. Others like confusion on some coding errors that I don’t know what is wrong with the code and I can’t solve it. These just make me frustrated with what I am solving code. In the future, I would like to master all the skills before working on the project. This way I don’t have to always look up online and in the book when I am writing code which will disrupt my thinking and thoughts on the code. This project helps me become a better coder and thinker on how to solve the code and make the code prettier for people to read and understand.
 
 **Appendix 3: Use of Envisioning Cards**  
+
 By reading the definition and introduction of direct and indirect stakeholders envisioning cards, we have a better understanding of the meaning of direct and indirect stakeholders, and it leads to deeper thinking of our users. By reading the political realities card, we went back and reconsider our dataset. The dataset we used includes the nation's data from a long time ago, but some of the countries separated and form new countries, and it is difficult for us to sort them, so it could be counted as the weakness of our data.  
